@@ -47,9 +47,14 @@ Basically sql is divide into two main catagories.
      DML stands for data manipulation language. It is used to work and 
       manipulate data in database.DML modifies the record in database.
      It is used to managing data within schema objects e.g.
+
 SELECT:         Retrieve data for database.
+
 INSERT:          Insert into table.
+
 UPDATE:        Update existing data in database.
+
 DELETE:          Delete all records from table.
+
 MERGE:         Upsert operations.
           
